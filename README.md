@@ -268,3 +268,7 @@ Chromium（标准库最小 WebSocket 实现，无第三方依赖），profile �
 └── tests/
     └── test_cookie_client.py  cookie 模式离线测试（mock，不碰真实账号）
 ```
+
+## License
+
+MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE). No Claude / Anthropic use permitted.
